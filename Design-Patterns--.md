@@ -1,0 +1,1 @@
+Guia para a descrição de cada padrão.
